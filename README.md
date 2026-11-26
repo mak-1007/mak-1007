@@ -1,16 +1,24 @@
-## Hi there 👋
+# Mohammad Aman Khan
 
-<!--
-**mak-1007/mak-1007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Subtitle:** Software Developer | Java Full Stack Developer | AI & GenAI Enthusiast
 
-Here are some ideas to get you started:
+### 💼 Work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 **I’m currently working on:** Enhanced Malaria Blood Smear Classification using Machine Learning.
+
+🌱 **I’m currently learning:** Java Full Stack Development, Spring Boot, React.js, and Generative AI.
+
+💬 **Ask me about:** Java, OOP, Data Structures & Algorithms, Spring Boot, REST APIs, SQL, MySQL, and React.js.
+
+📫 **How to reach me:** mohammadamankhan8900@gmail.com
+
+👨‍💻 **All of my projects:** [GitHub Repositories](https://github.com/mak-1007)
+
+⚡ **Fun fact:** I believe consistency and continuous learning are the keys to becoming a better developer.
+
+### 🚀 Technical Interests
+- Backend Development with Java and Spring Boot
+- Full Stack Web Development
+- Data Structures & Algorithms
+- Machine Learning and Generative AI
+- Building practical, real-world applications
