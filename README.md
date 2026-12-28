@@ -6,7 +6,7 @@
 
 🔭 **I’m currently working on:** Enhanced Malaria Blood Smear Classification using Machine Learning.
 
-🌱 **I’m currently learning:** Java Full Stack Development, Spring Boot, React.js, and Generative AI.
+🌱 **I’m currently learning:** Java Full Stack Development, Spring Boot, and Generative AI.
 
 💬 **Ask me about:** Java, OOP, Data Structures & Algorithms, Spring Boot, REST APIs, SQL, MySQL, and React.js.
 
